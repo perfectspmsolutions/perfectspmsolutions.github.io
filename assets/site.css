@@ -3,6 +3,16 @@
 #Top_bar #logo img { object-fit: contain; width: auto; height: 65px; }
 #Top_bar .menu li.open > ul, #Top_bar .menu li:hover > ul { display: block; }
 .animate { opacity: 1 !important; visibility: visible !important; }
+/* Keep columns in flow: these static sections have no scripted row height. */
+.equal-height-wrap .mcb-wrap:is(.valign-middle, .valign-bottom) > .mcb-wrap-inner {
+  top: auto;
+  transform: none;
+}
+@media (min-width: 768px) {
+  .equal-height-wrap > .section_wrapper { display: flex; flex-wrap: wrap; }
+  .equal-height-wrap > .section_wrapper > .valign-middle { align-self: center; }
+  .equal-height-wrap > .section_wrapper > .valign-bottom { align-self: flex-end; }
+}
 .hero-slider { position: relative; margin: 0; }
 .hero-slider img { width: 100%; height: auto; display: block; }
 .hero-slider [hidden] { display: none; }
