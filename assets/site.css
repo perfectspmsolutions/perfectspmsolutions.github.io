@@ -1,0 +1,36 @@
+/* Static navigation and galleries, independent of a CMS runtime. */
+#Top_bar { position: relative; top: 0; }
+#Top_bar #logo img { object-fit: contain; width: auto; height: 65px; }
+#Top_bar .menu li.open > ul, #Top_bar .menu li:hover > ul { display: block; }
+.animate { opacity: 1 !important; visibility: visible !important; }
+.hero-slider { position: relative; margin: 0; }
+.hero-slider img { width: 100%; height: auto; display: block; }
+.hero-slider [hidden] { display: none; }
+.hero-slider button { position: absolute; top: 50%; transform: translateY(-50%); background: #152b4399; color: white; font-size: 30px; padding: 8px 14px; margin: 0; }
+.hero-slider .prev { left: 1%; }
+.hero-slider .next { right: 1%; }
+.lgx-logo-carousel { display: flex; overflow-x: auto; gap: 10px; scroll-snap-type: x mandatory; }
+.lgx-logo-carousel .item { flex: 0 0 calc(25% - 8px); scroll-snap-align: start; }
+.lgx-logo-carousel .item img { width: 100%; height: 230px; object-fit: contain; }
+.carousel-controls, .video-actions { text-align: center; margin: 16px 0; }
+.video-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.video-grid img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.video-grid span { display: block; margin-top: 6px; }
+.phone-enquiry { padding: 1.5em; background: #f1f7fb; }
+iframe { max-width: 100%; }
+@media (max-width: 1239px) {
+  #Top_bar .responsive-menu-toggle { display: block; }
+  #Top_bar #menu { display: none; position: absolute; top: 100%; left: 0; width: 100%; height: auto; background: white; max-height: 75vh; overflow-y: auto; }
+  #Top_bar #menu.open { display: block; }
+  #Top_bar #menu ul { position: static; width: auto; }
+  #Top_bar #menu li { float: none; width: auto; }
+  #Top_bar #menu li > a { display: block; padding: 8px 16px; height: auto; line-height: 1.5; }
+  #Top_bar #menu .menu li:not(.open) > ul { display: none; }
+}
+@media (min-width: 1240px) { #Top_bar #menu { display: block; } }
+@media (max-width: 767px) {
+  #Top_bar #logo img { max-height: 48px; }
+  .lgx-logo-carousel .item { flex-basis: calc(50% - 5px); }
+  .lgx-logo-carousel .item img { height: 145px; }
+  .video-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

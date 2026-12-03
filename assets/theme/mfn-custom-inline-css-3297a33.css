@@ -1,0 +1,35 @@
+
+/* Lists */
+.list_item .list_right .desc { color: #adaeb3; }
+
+/* Testimonials */
+blockquote { background: none; font-size: 26px;line-height: 38px !important; margin: 0; top: 0; font-style: italic; }
+#home_testimonials .testimonials_slider.single-photo .testimonials_slider_ul li .bq_wrapper { margin: 0; }
+#home_testimonials .testimonials_slider.single-photo .hr_dots { display: none; }
+
+/* Pricing */
+.pricing-box { box-shadow: 0 4px 10px 5px rgba(0, 0, 0, 0.08); }
+.pricing-box .plan-header .image { padding: 30px 0; }
+.pricing-box .plan-inside { min-height: 105px; padding: 30px;  } 
+
+/* Footer */
+#Footer .footer_copy { background: #21293f url('/assets/media/1bda835-home_software_footer_bg.png') repeat-x left bottom; border: 0; }
+#Footer .footer_copy .one { margin-bottom: 30px; }
+
+.list_item .list_right .desc {
+    color: #484848 !important;
+}
+
+.subheader-both-left #Subheader .breadcrumbs {
+    margin-top: 0px !important;
+}@media only screen and (min-width: 767px){
+.tabs_vertical.ui-tabs .ui-tabs-nav {
+    width: 20%;
+    float: left;
+	}}
+
+@media only screen and (min-width: 767px){
+.tabs_vertical.ui-tabs .ui-tabs-panel {
+    width: 80%;
+	}}
+/*# sourceURL=mfn-custom-inline-css */
